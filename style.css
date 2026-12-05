@@ -32,6 +32,7 @@ nav {
   font-size: 1.5rem;
   font-weight: bold;
   color: #333;
+  cursor: pointer;
 }
 
 .logo span {
@@ -175,45 +176,107 @@ nav {
   object-fit: cover;
 }
 
-.playButton{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 80px;
-    height: 80px;
-    background: rgba(255, 255, 255, 0.9);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 1.5rem;
-    transition: transform 0.3s ease;
+.playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
 }
 
 .playButton:hover {
-    transform: translate(-50%, -50%) scale(1.1);
+  transform: translate(-50%, -50%) scale(1.1);
 }
 
-.stats{
-    display: flex;
-    justify-content: center;
-    gap: 5rem;
-    margin: 4rem 0;
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  margin: 4rem 0;
 }
 
-.statItem{
-    text-align: center;
+.statItem {
+  text-align: center;
 }
 
-.statNumber{
-    font-size: 3.5rem;
-    font-weight: 900;
-    color: #333;
+.statNumber {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #333;
 }
 
-.statLabel{
-    color: #666;
-    font-size: 0.9rem;
+.statLabel {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.services {
+  padding: 4rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  /* text-align: left; */
+  margin-bottom: 1rem;
+}
+
+.sectionLabel {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.serviceCard {
+  background-color: white;
+  border: 1px solid #4ce2bd;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.serviceCard.highlight {
+  color: #adcae9;
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.3);
+  background-size: cover;
+  background-position: center;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.serviceIcon {
+  width: 50px;
+  height: 50px;
 }
